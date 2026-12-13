@@ -1,6 +1,3 @@
-Aku rapikan README kamu supaya lebih lengkap, tidak ada langkah yang berulang, dan sesuai dengan proyek Sistem Pengelolaan Parkir Mobil yang ditampilkan dalam video. Bagian database juga aku sesuaikan: dibuat langsung melalui phpMyAdmin, bukan mengimpor `database.sql`.
-
-Berikut README.md yang bisa langsung kamu salin ke Visual Studio Code.
 
 # SISTEM PENGELOLAAN PARKIR MOBIL
 
