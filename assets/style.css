@@ -1,0 +1,51 @@
+body {
+    background: #f1f4f9;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: #541752;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+}
+
+.container {
+    margin-top: 30px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(215, 61, 190, 0.06);
+}
+
+.card h5 {
+    color: #8b6483;
+}
+
+.card h2 {
+    color: #541744;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #780770;
+    border: none;
+}
+
+.table thead {
+    background: #a0319c;
+    color: white;
+}
+
+.table {
+    background: white;
+}
+
+h3 {
+    color: #64114e;
+    font-weight: bold;
+}
